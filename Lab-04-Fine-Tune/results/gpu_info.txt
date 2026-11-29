@@ -1,0 +1,3 @@
+GPU: Tesla T4
+GPU memory: 14.6 GB
+Model: Qwen/Qwen2.5-0.5B-Instruct
