@@ -179,3 +179,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Lab 05
+rag_env/
+chroma_db/
+uploaded_pdfs/
+Lab-05-RAG-Pipeline/data/
