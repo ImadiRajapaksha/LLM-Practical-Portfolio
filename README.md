@@ -9,7 +9,7 @@ A hands-on portfolio of six practical labs on Large Language Models and Generati
 | 01 | [Machine Learning](Lab-01-Machine-Learning/) | Sentiment analysis with text preprocessing, Bag-of-Words and classical ML | Complete |
 | 02 | [LLMs in Everyday Life](Lab-02-LLM-Everyday-Life/) | Designing a student product with an LLM as a development partner | Complete |
 | 03 | [Tiny Transformer](Lab-03-Tiny-Transformer/) | A small GPT-style language model trained on TinyStories | Complete |
-| 04 | [Fine-Tuning](Lab-04-Fine-Tune/) | LoRA/QLoRA fine-tuning of a small instruction-tuned LLM | Pending |
+| 04 | [Fine-Tuning](Lab-04-Fine-Tune/) | LoRA/QLoRA fine-tuning of a small instruction-tuned LLM | Complete |
 | 05 | [RAG Pipeline](Lab-05-RAG-Pipeline/) | Retrieval-Augmented Generation with LangChain, ChromaDB, Ollama and Streamlit | Pending |
 | 06 | [AI Agents](Lab-06-AI-Agents/) | Tool-using agents with memory, RAG and n8n workflow automation | Pending |
 
