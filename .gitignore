@@ -185,3 +185,9 @@ rag_env/
 chroma_db/
 uploaded_pdfs/
 Lab-05-RAG-Pipeline/data/
+
+# Lab 06
+agent_env/
+Lab-06-AI-Agents/memory.db
+credentials.json
+token.json
