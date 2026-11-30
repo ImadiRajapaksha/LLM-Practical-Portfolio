@@ -11,7 +11,7 @@ A hands-on portfolio of six practical labs on Large Language Models and Generati
 | 03 | [Tiny Transformer](Lab-03-Tiny-Transformer/) | A small GPT-style language model trained on TinyStories | Complete |
 | 04 | [Fine-Tuning](Lab-04-Fine-Tune/) | LoRA/QLoRA fine-tuning of a small instruction-tuned LLM | Complete |
 | 05 | [RAG Pipeline](Lab-05-RAG-Pipeline/) | Retrieval-Augmented Generation with LangChain, ChromaDB, Ollama and Streamlit | Complete |
-| 06 | [AI Agents](Lab-06-AI-Agents/) | Tool-using agents with memory, RAG and n8n workflow automation | Pending |
+| 06 | [AI Agents](Lab-06-AI-Agents/) | Tool-using agents with memory, RAG and n8n workflow automation | Complete |
 
 See [Final-Reflection.md](Final-Reflection.md) for a summary of what was learned across the labs.
 
