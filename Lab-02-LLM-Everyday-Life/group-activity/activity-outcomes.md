@@ -58,9 +58,9 @@ We described each screen and used an AI design tool to draft the five main scree
 | Screen | Purpose |
 |--------|---------|
 | [Home](../screenshots/mockup-01-home.png) | Shows the safe-to-spend amount, a budget warning, spending by category and recent expenses. |
-| [Add Expense](../screenshots/mockup-02-add-expense.png) | Voice, receipt and bank SMS logging, with the details the AI understood. |
-| [Ask AI](../screenshots/mockup-03-ai-chat.png) | Chat where the student asks questions about their spending. |
-| [Insights](../screenshots/mockup-04-insights.png) | Weekly spending chart, AI weekly summary and monthly budgets. |
+| [Add Expense](../screenshots/mockup-02-insights.png) | Voice, receipt and bank SMS logging, with the details the AI understood. |
+| [Ask AI](../screenshots/mockup-03-add-expense.png) | Chat where the student asks questions about their spending. |
+| [Insights](../screenshots/mockup-04-ai-chat.png) | Weekly spending chart, AI weekly summary and monthly budgets. |
 | [Challenges](../screenshots/mockup-05-challenges.png) | Active challenge, savings goal and suggested challenges. |
 
 ## How We Used the LLM
